@@ -10,7 +10,6 @@ Try the live application hosted via GitHub Pages:
 
 **[Launch Image Studio Live Demo](https://uzairsuriya.github.io/image-studio/)**
 
-*(Note: Once you enable GitHub Pages in your repository settings using the steps below, your app will be live at this URL.)*
 
 ---
 
