@@ -89,13 +89,9 @@ You can deploy this project online for free in under a minute using GitHub Pages
 5. Under **Branch**, select **`main`** (and keep the folder set to **`/ (root)`**), then click **Save**.
 6. Wait 1–2 minutes and refresh the page. Your live site link (`https://uzairsuriya.github.io/image-studio/`) will appear at the top of the Pages settings screen.
 
-*(Tip: You can also paste that live URL into the **Website** field under your repository's **About** section on the main code page so visitors can find it easily.)*
-
 ---
 
 ## 📸 Screenshots
-
-*(Tip: Add a screenshot of the Editor and Quick Resize views here once deployed!)*
 
 ```markdown
 ![Image Studio Preview](screenshot.png)
