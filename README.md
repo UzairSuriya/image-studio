@@ -93,9 +93,7 @@ You can deploy this project online for free in under a minute using GitHub Pages
 
 ## 📸 Screenshots
 
-```markdown
 ![Image Studio Preview](screenshot.png)
-```
 
 ---
 
